@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>🔐 Password Generator</h1>
+            <p>Create Strong and Secure Passwords</p>
+        </div>
+
+        <div class="generator-card">
+
+            <h2>Generate Password</h2>
+
+            <div class="password-box">
+                <input
+                    type="text"
+                    id="password"
+                    placeholder="Your password will appear here"
+                    readonly
+                >
+
+                <button id="copyBtn" type="button">
+                    📋 Copy
+                </button>
+            </div>
+
+            <p id="copyMessage"></p>
+
+            <div class="length-section">
+                <label for="length">
+                    Password Length:
+                    <span id="lengthValue">12</span>
+                </label>
+
+                <input
+                    type="range"
+                    id="length"
+                    min="8"
+                    max="32"
+                    value="12"
+                >
+            </div>
+
+            <div class="options">
+
+                <label>
+                    <input type="checkbox" id="uppercase" checked>
+                    Uppercase Letters (A-Z)
+                </label>
+
+                <label>
+                    <input type="checkbox" id="lowercase" checked>
+                    Lowercase Letters (a-z)
+                </label>
+
+                <label>
+                    <input type="checkbox" id="numbers" checked>
+                    Numbers (0-9)
+                </label>
+
+                <label>
+                    <input type="checkbox" id="symbols" checked>
+                    Special Characters (!@#$)
+                </label>
+
+            </div>
+
+            <div class="strength-section">
+                <p>Password Strength:
+                    <span id="strength">Not Generated</span>
+                </p>
+
+                <div class="strength-bar">
+                    <div id="strengthProgress"></div>
+                </div>
+            </div>
+
+            <button id="generateBtn" class="generate-btn">
+                Generate Password 🔑
+            </button>
+
+        </div>
+
+        <div class="footer">
+            <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
